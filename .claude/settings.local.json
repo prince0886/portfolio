@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/arnavraj/Desktop/EquaL-Vision/**)",
+      "Bash(unzip -l equalai-app-deploy.zip)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s http://localhost:5173/)",
+      "Bash(npx tsc *)",
+      "Bash(echo \"EXIT: $?\")",
+      "Read(//private/tmp/**)",
+      "Bash(node -e ' *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(xargs kill -9)",
+      "Bash(grep -n \"backdropFilter\\\\|const ctrlBtn\\\\|rgba\\(255,255,255,0\\\\|>CC<\\\\|Toggle captions\\\\|Close assistant\\\\|{status}\\\\|caption\\\\|aria-live\" components/OrbOverlay.tsx)",
+      "Read(//Users/arnavraj/.claude/skills/ui-ux-pro-max/**)",
+      "Bash(python3 scripts/search.py \"mobile app prototype interaction accessibility focus states touch targets animation\" --domain ux -n 12)",
+      "Bash(python3 -)",
+      "Bash(node --check /tmp/mcr_check.js)",
+      "Skill(impeccable)",
+      "Skill(impeccable:*)",
+      "Bash(node .claude/skills/impeccable/scripts/context.mjs)",
+      "Bash(node /Users/arnavraj/.claude/skills/impeccable/scripts/context.mjs)",
+      "Bash(node -)",
+      "Bash(rm -f index.html serve.js .claude/launch.json)",
+      "Bash(rmdir .claude)",
+      "Bash(awk '{print $5, $NF}')",
+      "Bash(awk '{print $1\" lines\"}')",
+      "Bash(python3 -c \"import fitz; print\\('pymupdf ok'\\)\")",
+      "Bash(/usr/bin/python3 -c \"import Quartz; print\\('quartz ok'\\)\")",
+      "Bash(brew install *)"
+    ]
+  }
+}
